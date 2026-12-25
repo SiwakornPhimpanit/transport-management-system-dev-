@@ -1,0 +1,10 @@
+/.env
+/vendor/
+/node_modules/
+/dist/
+/.phpunit*cache*
+/storage/*.sqlite*
+/storage/uploads/*/*
+/storage/logs/*
+/storage/exports/*
+!.gitkeep

@@ -1,0 +1,1 @@
+section{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}article{background:white;border:1px solid #dae5ef;padding:24px;border-radius:16px}strong{display:block;font-size:30px;color:#067365}

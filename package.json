@@ -1,0 +1,16 @@
+{
+  "name": "transport-management-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Transport Management System (PHP MVC starter with Node.js build and dev scripts)",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/dev.mjs",
+    "start": "node scripts/dev.mjs",
+    "check": "node scripts/build.mjs --check"
+  }
+}
